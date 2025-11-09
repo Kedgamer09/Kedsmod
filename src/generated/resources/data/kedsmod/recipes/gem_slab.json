@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "kedsmod:gem"
+    }
+  },
+  "pattern": [
+    "   ",
+    "GGG",
+    "   "
+  ],
+  "result": {
+    "count": 6,
+    "item": "kedsmod:gem_slab"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,8 @@
+// 1.20.1	2025-10-31T09:08:23.7162017	Tags for minecraft:block mod id kedsmod
+c3075d06689e216fa7ceb66d43f16a1aedc201eb data/kedsmod/tags/blocks/metal_detector_valuables.json
+1a54198cc4c9a4ef6fdff4d94881ae64b5ab9cd4 data/kedsmod/tags/blocks/needs_gem_tool.json
+2422c63baa061cb0f56bebc02b0405a99d3e15b6 data/minecraft/tags/blocks/fences.json
+a98c9570a6c9146de1b4d449a3bc40ddc035f291 data/minecraft/tags/blocks/fence_gates.json
+fa29bbebba4313b2052e486d0a4540d63f11042a data/minecraft/tags/blocks/mineable/pickaxe.json
+53bde3665db9b789d042e192c0d2289a94d1c55c data/minecraft/tags/blocks/needs_iron_tool.json
+26661d4cd09d90725acc030053cebc5555e013bf data/minecraft/tags/blocks/walls.json

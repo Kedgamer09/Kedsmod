@@ -1,0 +1,9 @@
+{
+  "entries": [
+    "kedsmod:poop_from_villager",
+    "kedsmod:metal_detector_from_toolsmith_chest",
+    "kedsmod:metal_detector_from_suspicious_sand",
+    "kedsmod:poop_from_dirt"
+  ],
+  "replace": false
+}

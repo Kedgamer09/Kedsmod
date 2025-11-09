@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "kedsmod:block/gem_pressure_plate"
+    },
+    "powered=true": {
+      "model": "kedsmod:block/gem_pressure_plate_down"
+    }
+  }
+}

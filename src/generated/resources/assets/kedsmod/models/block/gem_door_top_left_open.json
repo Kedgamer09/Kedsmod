@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/door_top_left_open",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "bottom": "kedsmod:block/gem_door_bottom",
+    "top": "kedsmod:block/gem_door_top"
+  }
+}

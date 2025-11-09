@@ -1,0 +1,46 @@
+{
+  "item.kedsmod.gem": "Gem",
+  "item.kedsmod.imperfect_gem": "Imperfect Gem",
+  "item.kedsmod.poop": "Poop",
+  "item.kedsmod.condensed_coal": "Condensed Coal",
+  "item.kedsmod.gem_stick": "Gem Stick",
+  "item.kedsmod.noise": "n0|$3",
+
+
+  "item.kedsmod.metal_detector": "Metal Detector",
+  "tooltip.kedsmod.metal_detector.tooltip": "Finds valuable resources underneath the ground",
+
+  "item.kedsmod.gem_staff": "Gem Staff",
+
+  "item.kedsmod.gem_sword": "Gem Sword",
+  "item.kedsmod.gem_pickaxe": "Gem Pickaxe",
+  "item.kedsmod.gem_axe": "Gem Axe",
+  "item.kedsmod.gem_shovel": "Gem Shovel",
+  "item.kedsmod.gem_hoe": "Gem Hoe",
+
+  "item.kedsmod.gem_helmet": "Gem Helmet",
+  "item.kedsmod.gem_chestplate": "Gem Chestplate",
+  "item.kedsmod.gem_leggings": "Gem Leggings",
+  "item.kedsmod.gem_boots": "Gem Boots",
+
+  "block.kedsmod.gem_ore": "Gem Ore",
+  "block.kedsmod.gem_block": "Gem Block",
+  "block.kedsmod.imperfect_gem_block": "Imperfect Gem Block",
+  "block.kedsmod.gem_frown": "Gem Frown",
+
+  "block.kedsmod.gem_stairs": "Gem Stairs",
+  "block.kedsmod.gem_slab": "Gem Slab",
+  "block.kedsmod.gem_button": "Gem Button",
+  "block.kedsmod.gem_pressure_plate": "Gem Pressure Plate",
+  "block.kedsmod.gem_fence": "Gem Fence",
+  "block.kedsmod.gem_fence_gate": "Gem Fence Gate",
+  "block.kedsmod.gem_wall": "Gem Wall",
+  "block.kedsmod.gem_door": "Gem Door",
+  "block.kedsmod.gem_trapdoor": "Gem Trapdoor",
+
+
+  "block.kedsmod.sound_block": "Sound Block",
+  "tooltip.kedsmod.sound_block.tooltip": "Produces a sound when right clicked\nalso will kill you when touched",
+
+  "creativetab.testing_tab": "Testing Tab"
+}

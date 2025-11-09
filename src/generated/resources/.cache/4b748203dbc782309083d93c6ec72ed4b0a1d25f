@@ -1,0 +1,6 @@
+// 1.20.1	2025-11-08T21:44:15.4203839	Global Loot Modifiers : kedsmod
+2fe92baa904401a09ffe6adc89b2593c0b66a8f3 data/forge/loot_modifiers/global_loot_modifiers.json
+a1bee9540cd0aabb17b46f7ce6dcb0f65969718a data/kedsmod/loot_modifiers/metal_detector_from_suspicious_sand.json
+7754f4caa4c9a35d8249faca6b3cc6ce088b064b data/kedsmod/loot_modifiers/metal_detector_from_toolsmith_chest.json
+3e77c09a0af8ddf7fc2023555ba28939139f173c data/kedsmod/loot_modifiers/poop_from_dirt.json
+939f006d0b23e7c2ab67bfc86fe7d8b1935c2bf6 data/kedsmod/loot_modifiers/poop_from_villager.json

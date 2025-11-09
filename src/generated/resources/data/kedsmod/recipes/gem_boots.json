@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "kedsmod:gem"
+    }
+  },
+  "pattern": [
+    "   ",
+    "G G",
+    "G G"
+  ],
+  "result": {
+    "item": "kedsmod:gem_boots"
+  },
+  "show_notification": true
+}

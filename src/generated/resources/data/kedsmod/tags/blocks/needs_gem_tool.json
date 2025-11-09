@@ -1,0 +1,13 @@
+{
+  "values": [
+    "kedsmod:sound_block",
+    "kedsmod:gem_door",
+    "kedsmod:gem_fence",
+    "kedsmod:gem_button",
+    "kedsmod:gem_wall",
+    "kedsmod:gem_stairs",
+    "kedsmod:gem_slab",
+    "kedsmod:gem_pressure_plate",
+    "kedsmod:gem_fence_gate"
+  ]
+}

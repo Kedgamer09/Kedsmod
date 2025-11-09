@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "kedsmod:gem"
+    }
+  },
+  "pattern": [
+    "   ",
+    "   ",
+    " GG"
+  ],
+  "result": {
+    "count": 2,
+    "item": "kedsmod:gem_pressure_plate"
+  },
+  "show_notification": true
+}

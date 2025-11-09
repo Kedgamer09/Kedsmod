@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "kedsmod:block/gem_slab"
+    },
+    "type=double": {
+      "model": "kedsmod:block/gem_block"
+    },
+    "type=top": {
+      "model": "kedsmod:block/gem_slab_top"
+    }
+  }
+}

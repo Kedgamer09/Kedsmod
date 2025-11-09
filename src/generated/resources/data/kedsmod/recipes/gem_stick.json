@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "kedsmod:gem"
+    }
+  },
+  "pattern": [
+    "   ",
+    "  G",
+    "  G"
+  ],
+  "result": {
+    "count": 4,
+    "item": "kedsmod:gem_stick"
+  },
+  "show_notification": true
+}

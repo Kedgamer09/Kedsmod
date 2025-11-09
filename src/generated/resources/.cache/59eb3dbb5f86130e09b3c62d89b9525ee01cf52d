@@ -1,0 +1,15 @@
+// 1.20.1	2025-10-31T09:08:23.7146765	Loot Tables
+ec3e2db4ace507384b9bb08d19913cb54d8381dc data/kedsmod/loot_tables/blocks/gem_block.json
+3febbe0312400331c30f50b6382b73311b8d243b data/kedsmod/loot_tables/blocks/gem_button.json
+0d9c4b3cef8a788686a80584234bd729eccee935 data/kedsmod/loot_tables/blocks/gem_door.json
+7146092071a1828f4e39b522a3b80d21951a8c0f data/kedsmod/loot_tables/blocks/gem_fence.json
+2329133a860148f6222b2d6a542d638f9ea8374f data/kedsmod/loot_tables/blocks/gem_fence_gate.json
+f9f8e95496657d1da1f1b304da56d46490d46dc6 data/kedsmod/loot_tables/blocks/gem_frown.json
+2ef0567ced0122e37dedcd9f480f36d6002b287c data/kedsmod/loot_tables/blocks/gem_ore.json
+041659af779fe72a5dde673a0a37b0e1880a59b1 data/kedsmod/loot_tables/blocks/gem_pressure_plate.json
+61102ad17b7305b0ead4ab48051c137f0d43fbdf data/kedsmod/loot_tables/blocks/gem_slab.json
+71a81dd5021e73daf6bd4409f70046aba1ffaf72 data/kedsmod/loot_tables/blocks/gem_stairs.json
+1a42e6f27244b5c5b4d8a47ff61063e60667cf22 data/kedsmod/loot_tables/blocks/gem_trapdoor.json
+be2d800dc0fdecc5c69b204c5dfa9df58fd9b074 data/kedsmod/loot_tables/blocks/gem_wall.json
+b267d96ca915dd39c2d91b306da09448621b834d data/kedsmod/loot_tables/blocks/imperfect_gem_block.json
+3403bd961f04aad6b453ba9445ee919c45d4df4a data/kedsmod/loot_tables/blocks/sound_block.json
