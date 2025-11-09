@@ -1,4 +1,4 @@
-// 1.20.1	2025-10-31T09:08:23.7167166	Item Models: kedsmod
+// 1.20.1	2025-11-09T12:40:39.2810605	Item Models: kedsmod
 6562b1ed520058dd2cfba9319a336ee9bbbd376c assets/kedsmod/models/item/condensed_coal.json
 4610a7685446925d3707f7a05c1e8a5a62467477 assets/kedsmod/models/item/gem.json
 14531d605aad3b9cdb1cd66d5b1081a1f3ac20d6 assets/kedsmod/models/item/gem_axe.json
@@ -64,3 +64,4 @@ cb3960e777c55f5d29980efcaf331fc1eb645f5a assets/kedsmod/models/item/imperfect_ge
 7cab68432c44d32053ae10177d9c832af61645ac assets/kedsmod/models/item/metal_detector.json
 212288b2ef888ef65540dd1a7088b03c3c30606a assets/kedsmod/models/item/noise.json
 e314c0b0d928fc5188317f63c3172fd13b2254d4 assets/kedsmod/models/item/poop.json
+cc8ab6f9b4db46619b15ebb9522cf621ea49d68e assets/kedsmod/models/item/strawberry_seeds.json

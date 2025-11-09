@@ -1,4 +1,4 @@
-// 1.20.1	2025-10-31T09:08:23.7146765	Loot Tables
+// 1.20.1	2025-11-09T12:40:39.2805416	Loot Tables
 ec3e2db4ace507384b9bb08d19913cb54d8381dc data/kedsmod/loot_tables/blocks/gem_block.json
 3febbe0312400331c30f50b6382b73311b8d243b data/kedsmod/loot_tables/blocks/gem_button.json
 0d9c4b3cef8a788686a80584234bd729eccee935 data/kedsmod/loot_tables/blocks/gem_door.json
@@ -13,3 +13,4 @@ f9f8e95496657d1da1f1b304da56d46490d46dc6 data/kedsmod/loot_tables/blocks/gem_fro
 be2d800dc0fdecc5c69b204c5dfa9df58fd9b074 data/kedsmod/loot_tables/blocks/gem_wall.json
 b267d96ca915dd39c2d91b306da09448621b834d data/kedsmod/loot_tables/blocks/imperfect_gem_block.json
 3403bd961f04aad6b453ba9445ee919c45d4df4a data/kedsmod/loot_tables/blocks/sound_block.json
+d41daffcfb3957f96c871ce485b42ed46303a10c data/kedsmod/loot_tables/blocks/strawberry_block.json

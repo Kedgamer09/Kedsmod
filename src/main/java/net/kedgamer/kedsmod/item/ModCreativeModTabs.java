@@ -45,6 +45,8 @@ public class ModCreativeModTabs {
                         pOutput.accept(ModItems.GEM_LEGGINGS.get());
                         pOutput.accept(ModItems.GEM_BOOTS.get());
 
+                        pOutput.accept(ModItems.STRAWBERRY_SEEDS.get());
+
                         pOutput.accept(ModBlocks.IMPERFECT_GEM_BLOCK.get());
                         pOutput.accept(ModBlocks.GEM_BLOCK.get());
                         pOutput.accept(ModBlocks.GEM_ORE.get());

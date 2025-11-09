@@ -2,6 +2,7 @@ package net.kedgamer.kedsmod.block;
 
 import net.kedgamer.kedsmod.KedsMod;
 import net.kedgamer.kedsmod.block.custom.SoundBlock;
+import net.kedgamer.kedsmod.block.custom.StrawberryCropBlock;
 import net.kedgamer.kedsmod.item.ModItems;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.util.valueproviders.UniformInt;
@@ -60,6 +61,9 @@ public class ModBlocks {
             () -> new DoorBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BLOCK).sound(SoundType.AMETHYST).noOcclusion(), BlockSetType.OAK));
     public static final RegistryObject<Block> GEM_TRAPDOOR = registerBlock("gem_trapdoor",
             () -> new TrapDoorBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BLOCK).sound(SoundType.AMETHYST).noOcclusion(), BlockSetType.OAK));
+
+    public static final RegistryObject<Block> STRAWBERRY_CROP = BLOCKS.register("strawberry_block",
+            () -> new StrawberryCropBlock(BlockBehaviour.Properties.copy(Blocks.WHEAT).noOcclusion().noCollission()));
 
 
     private static <T extends Block> RegistryObject<T> registerBlock(String name, Supplier<T> block) {

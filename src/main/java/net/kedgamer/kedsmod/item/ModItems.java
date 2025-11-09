@@ -1,6 +1,7 @@
 package net.kedgamer.kedsmod.item;
 
 import net.kedgamer.kedsmod.KedsMod;
+import net.kedgamer.kedsmod.block.ModBlocks;
 import net.kedgamer.kedsmod.item.custom.FuelItem;
 import net.kedgamer.kedsmod.item.custom.MetalDetectorItem;
 import net.kedgamer.kedsmod.item.custom.ModArmorItem;
@@ -55,6 +56,10 @@ public class ModItems {
             () -> new ArmorItem(ModArmorMaterials.GEM, ArmorItem.Type.LEGGINGS , new Item.Properties()));
     public static final RegistryObject<Item> GEM_BOOTS = ITEMS.register("gem_boots",
             () -> new ArmorItem(ModArmorMaterials.GEM, ArmorItem.Type.BOOTS , new Item.Properties()));
+
+
+    public static final RegistryObject<Item> STRAWBERRY_SEEDS = ITEMS.register("strawberry_seeds",
+            () -> new ItemNameBlockItem(ModBlocks.STRAWBERRY_CROP.get(),new Item.Properties()));
 
     public static final RegistryObject<Item> NOISE = ITEMS.register("noise",
             () -> new SwordItem(ModToolTiers.GEM, 694201322 , 0 , new Item.Properties()));
