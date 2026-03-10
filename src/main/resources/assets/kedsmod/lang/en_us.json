@@ -40,6 +40,8 @@
   "block.kedsmod.gem_door": "Gem Door",
   "block.kedsmod.gem_trapdoor": "Gem Trapdoor",
 
+  "block.kedsmod.catmint": "Catmint",
+
 
   "block.kedsmod.sound_block": "Sound Block",
   "tooltip.kedsmod.sound_block.tooltip": "Produces a sound when right clicked\nalso will kill you when touched",

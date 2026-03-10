@@ -10,5 +10,6 @@ public class ModFoods {
             .alwaysEat()
             .nutrition(10)
             .saturationMod(20)
-            .effect(() -> new MobEffectInstance(MobEffects.ABSORPTION, 600), 1f).build();
+            .effect(() -> new MobEffectInstance(MobEffects.ABSORPTION, 600), 1f)
+            .build();
 }

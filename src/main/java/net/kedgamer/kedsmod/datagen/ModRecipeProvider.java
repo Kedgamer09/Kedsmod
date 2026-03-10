@@ -28,7 +28,7 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
     protected void buildRecipes(Consumer<FinishedRecipe> pWriter) {
         oreSmelting(pWriter, GEM_SMELTABLES, RecipeCategory.MISC, ModItems.GEM.get(), 0.25f, 200, "gem");
         oreBlasting(pWriter, GEM_SMELTABLES, RecipeCategory.MISC, ModItems.GEM.get(), 0.25f, 100, "gem");
-        oreBlasting(pWriter, GEM_BLOCK_SMELTABLES, RecipeCategory.MISC, ModBlocks.IMPERFECT_GEM_BLOCK.get(), 0.25f, 300, "gem");
+        oreBlasting(pWriter, GEM_BLOCK_SMELTABLES, RecipeCategory.MISC, ModBlocks.GEM_BLOCK.get(), 0.25f, 300, "gem");
 
 
         ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModBlocks.GEM_BLOCK.get())

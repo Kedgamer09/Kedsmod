@@ -2,6 +2,7 @@ package net.kedgamer.kedsmod.item.custom;
 
 import com.google.common.collect.ImmutableMap;
 import net.kedgamer.kedsmod.item.ModArmorMaterials;
+import net.minecraft.network.chat.Component;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.player.Player;
@@ -17,7 +18,7 @@ public class ModArmorItem extends ArmorItem {
             (new ImmutableMap.Builder<ArmorMaterial, MobEffectInstance>())
                     .put(ModArmorMaterials.GEM,
                             new MobEffectInstance(
-                            MobEffects.ABSORPTION, 200, 1, false,false, true))
+                            MobEffects.NIGHT_VISION, 400, 1, false,false, true))
 
                     .build();
 
@@ -48,9 +49,13 @@ public class ModArmorItem extends ArmorItem {
 
     private void addStatusEffectForMaterial(Player player, ArmorMaterial mapArmorMaterial,
                                             MobEffectInstance mapStatusEffect) {
-        boolean hasPlayerEffect = player.hasEffect(mapStatusEffect.getEffect());
+        MobEffectInstance currentEffect = player.getEffect(mapStatusEffect.getEffect());
 
-        if(hasCorrectArmorOn(mapArmorMaterial, player) && !hasPlayerEffect) {
+        if (!hasCorrectArmorOn(mapArmorMaterial, player)) {
+            return;
+        }
+
+        if (currentEffect == null || (currentEffect.getAmplifier() == mapStatusEffect.getAmplifier() && currentEffect.getDuration() <= 400)) {
             player.addEffect(new MobEffectInstance(mapStatusEffect));
         }
     }

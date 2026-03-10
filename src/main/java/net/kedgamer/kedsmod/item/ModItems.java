@@ -3,6 +3,7 @@ package net.kedgamer.kedsmod.item;
 import net.kedgamer.kedsmod.KedsMod;
 import net.kedgamer.kedsmod.block.ModBlocks;
 import net.kedgamer.kedsmod.item.custom.FuelItem;
+import net.kedgamer.kedsmod.item.custom.GemSwordItem;
 import net.kedgamer.kedsmod.item.custom.MetalDetectorItem;
 import net.kedgamer.kedsmod.item.custom.ModArmorItem;
 import net.minecraft.world.item.*;
@@ -38,7 +39,7 @@ public class ModItems {
 
 
     public static final RegistryObject<Item> GEM_SWORD = ITEMS.register("gem_sword",
-            () -> new SwordItem(ModToolTiers.GEM, 4 , 3, new Item.Properties()));
+            () -> new GemSwordItem(ModToolTiers.GEM, 4 , 3, new Item.Properties()));
     public static final RegistryObject<Item> GEM_PICKAXE = ITEMS.register("gem_pickaxe",
             () -> new PickaxeItem(ModToolTiers.GEM, 1 , 3, new Item.Properties()));
     public static final RegistryObject<Item> GEM_AXE = ITEMS.register("gem_axe",
@@ -60,6 +61,8 @@ public class ModItems {
 
     public static final RegistryObject<Item> STRAWBERRY_SEEDS = ITEMS.register("strawberry_seeds",
             () -> new ItemNameBlockItem(ModBlocks.STRAWBERRY_CROP.get(),new Item.Properties()));
+
+
 
     public static final RegistryObject<Item> NOISE = ITEMS.register("noise",
             () -> new SwordItem(ModToolTiers.GEM, 694201322 , 0 , new Item.Properties()));

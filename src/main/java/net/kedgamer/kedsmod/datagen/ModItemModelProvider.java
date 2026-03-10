@@ -77,7 +77,7 @@ public class ModItemModelProvider extends ItemModelProvider {
         trimmedArmorItem(ModItems.GEM_LEGGINGS);
         trimmedArmorItem(ModItems.GEM_BOOTS);
 
-
+        simpleBlockItemBlockTexture(ModBlocks.CATMINT);
 
     }
 
@@ -167,6 +167,12 @@ public class ModItemModelProvider extends ItemModelProvider {
     }
 
     private ItemModelBuilder simpleBlockItem(RegistryObject<Block> block) {
+        return withExistingParent(block.getId().getPath(),
+                ResourceLocation.tryParse("item/generated")).texture("layer0",
+                ResourceLocation.tryBuild(KedsMod.MOD_ID, "item/" + block.getId().getPath()));
+    }
+
+    private ItemModelBuilder simpleBlockItemBlockTexture(RegistryObject<Block> block) {
         return withExistingParent(block.getId().getPath(),
                 ResourceLocation.tryParse("item/generated")).texture("layer0",
                 ResourceLocation.tryBuild(KedsMod.MOD_ID, "block/" + block.getId().getPath()));

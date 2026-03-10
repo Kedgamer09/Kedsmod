@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "kedsmod:block/gem_door"
+    "layer0": "kedsmod:item/gem_door"
   }
 }

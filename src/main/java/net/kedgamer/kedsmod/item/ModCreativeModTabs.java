@@ -63,6 +63,8 @@ public class ModCreativeModTabs {
                         pOutput.accept(ModBlocks.GEM_WALL.get());
                         pOutput.accept(ModBlocks.GEM_SLAB.get());
                         pOutput.accept(ModBlocks.GEM_DOOR.get());
+
+                        pOutput.accept(ModBlocks.CATMINT.get());
                     })
                     .build());
 

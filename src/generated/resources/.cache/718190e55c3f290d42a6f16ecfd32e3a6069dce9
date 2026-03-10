@@ -1,4 +1,5 @@
-// 1.20.1	2025-11-09T12:40:39.2810605	Item Models: kedsmod
+// 1.20.1	2026-03-10T12:02:25.7800636	Item Models: kedsmod
+f31a87d20ebf57e826972cb32bfbc3cab36720f1 assets/kedsmod/models/item/catmint.json
 6562b1ed520058dd2cfba9319a336ee9bbbd376c assets/kedsmod/models/item/condensed_coal.json
 4610a7685446925d3707f7a05c1e8a5a62467477 assets/kedsmod/models/item/gem.json
 14531d605aad3b9cdb1cd66d5b1081a1f3ac20d6 assets/kedsmod/models/item/gem_axe.json
@@ -25,7 +26,7 @@ e14c888d2afb11861ad0fa3e064827300ea57a1f assets/kedsmod/models/item/gem_chestpla
 ebf37c25b4fa10042e9ffb2fef3b86c8933a1e47 assets/kedsmod/models/item/gem_chestplate_netherite_trim.json
 90ac97db21b76fe9d8a5c30dcfd42235bcca0e36 assets/kedsmod/models/item/gem_chestplate_quartz_trim.json
 f814e9c608d6b0022b0a4e57b1692954350789f3 assets/kedsmod/models/item/gem_chestplate_redstone_trim.json
-8998f540b157838f02424732ed5252b9c3d18829 assets/kedsmod/models/item/gem_door.json
+56f060f3dca541223355f8cfe973eaea643662bd assets/kedsmod/models/item/gem_door.json
 28a3386778b53538fda8b6296558bfb50d973ddb assets/kedsmod/models/item/gem_fence.json
 50baa6a59041e3e51885c6a448496967963abdd0 assets/kedsmod/models/item/gem_fence_gate.json
 278233fe22e9651d190cb8141ba8faeb33ff5b97 assets/kedsmod/models/item/gem_helmet.json

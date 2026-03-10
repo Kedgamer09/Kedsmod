@@ -1,8 +1,9 @@
-// 1.20.1	2025-10-31T09:08:23.7151829	Recipes
+// 1.20.1	2026-03-08T13:09:23.5730461	Recipes
 48170810cd805bf42ff664fb1e1f4ae0c31509c4 data/kedsmod/advancements/recipes/misc/condensed_coal.json
 0bc00c27c3ef82131c429573114bf5f6a40f9523 data/kedsmod/advancements/recipes/misc/gem.json
 cfe7237459e17ab7209d4689df003c6695c1969b data/kedsmod/advancements/recipes/misc/gem_axe.json
 3f12f3d7303f54bd8e461ccf329abddd563bb195 data/kedsmod/advancements/recipes/misc/gem_block.json
+5b68a9bd0cb87b0319bc5d107f9387138251ef44 data/kedsmod/advancements/recipes/misc/gem_block_from_blasting_imperfect_gem_block.json
 4b7ec3dc71fb06c3ab9dad84e8bad10953697c41 data/kedsmod/advancements/recipes/misc/gem_boots.json
 9218f3c13c00ef6e63e7ab5d7f4aa43dc9c3686a data/kedsmod/advancements/recipes/misc/gem_button.json
 047028a406fb79e8848bf382f664d75304f6b073 data/kedsmod/advancements/recipes/misc/gem_chestplate.json
@@ -28,12 +29,12 @@ feb4209adc06d67e1da4be5ecdb4dfac73f26e0f data/kedsmod/advancements/recipes/misc/
 3f66bbee02bf319ba59aa4628e71a25bc8d8f6f2 data/kedsmod/advancements/recipes/misc/gem_wall.json
 37cd566d2e8ddc7e84df48594d7485a64e9e0f55 data/kedsmod/advancements/recipes/misc/imperfect_gem.json
 9c31df2ba20d8f99dcc825d82c4776df845cc10d data/kedsmod/advancements/recipes/misc/imperfect_gem_block.json
-7f513c1e4f7de4d72bc867d964cdf9356cd38de2 data/kedsmod/advancements/recipes/misc/imperfect_gem_block_from_blasting_imperfect_gem_block.json
 b899a7cf6a8923701fb38f5a81a7edc4827ef0ea data/kedsmod/advancements/recipes/misc/metal_detector.json
 ca44483cd0a874d331bf4523a41bf15cc5d18a00 data/kedsmod/recipes/condensed_coal.json
 750fbb9fa728ab7732a76961dc191e71cec6350b data/kedsmod/recipes/gem.json
 b1e1848ccaa5c15e8b574561fba65d58e8f3ad41 data/kedsmod/recipes/gem_axe.json
 8de8f2a76f1cee8a4bebac0104bd6e8e53f8d129 data/kedsmod/recipes/gem_block.json
+7a7d8eb23b101e6937901d177b03df7438d02e6a data/kedsmod/recipes/gem_block_from_blasting_imperfect_gem_block.json
 6c6f6cc568d30184397bf4426f003d3aed5c1123 data/kedsmod/recipes/gem_boots.json
 7e44b58efe9a902a526b113ff4e235fbcd3aae5b data/kedsmod/recipes/gem_button.json
 28f369c2caf00bd1d6f95f1af29c121e8b303fad data/kedsmod/recipes/gem_chestplate.json
@@ -59,5 +60,4 @@ b8ff8375080baf35f14f79a9e73a5c214cc9afde data/kedsmod/recipes/gem_sword.json
 182d99f3fbdf6c8b57ca8be1455dae6b499f9ffd data/kedsmod/recipes/gem_wall.json
 8c6dc3e3767e7b40542273485b05e27d35c369f5 data/kedsmod/recipes/imperfect_gem.json
 3213327f6949b3942d1daf49c69e9ea5bd26b7d5 data/kedsmod/recipes/imperfect_gem_block.json
-5d7dc989c6502698a5649e4294f591409e7553d3 data/kedsmod/recipes/imperfect_gem_block_from_blasting_imperfect_gem_block.json
 b87edeea24a01bf473b091adad74c03162ee4b35 data/kedsmod/recipes/metal_detector.json
