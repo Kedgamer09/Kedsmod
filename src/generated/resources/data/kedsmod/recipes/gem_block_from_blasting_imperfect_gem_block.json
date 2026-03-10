@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "blocks",
+  "cookingtime": 300,
+  "experience": 0.25,
+  "group": "gem",
+  "ingredient": {
+    "item": "kedsmod:imperfect_gem_block"
+  },
+  "result": "kedsmod:gem_block"
+}

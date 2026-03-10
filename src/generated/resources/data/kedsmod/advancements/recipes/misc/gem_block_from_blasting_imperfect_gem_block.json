@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_imperfect_gem_block": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "kedsmod:imperfect_gem_block"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "kedsmod:gem_block_from_blasting_imperfect_gem_block"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_imperfect_gem_block",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "kedsmod:gem_block_from_blasting_imperfect_gem_block"
+    ]
+  },
+  "sends_telemetry_event": false
+}
